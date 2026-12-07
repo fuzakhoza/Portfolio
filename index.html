@@ -3,9 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="logo.png">
     <title>Fuzuyise Khoza | Cyber Security Architect & AppSec Portfolio</title>
 </head>
 <body style="background:#0f172a; color:#f8fafc; margin:0; font-family:sans-serif; line-height:1.6; padding-bottom:100px; box-sizing:border-box;">
+    <div style="text-align: center; margin-bottom: 18px;">
+      <img src="logo.png" alt="Fuzuyise Khoza DFIR & Cybersecurity Specialist Logo" style="width: 150px; height: 150px; border-radius: 50%; border: 2px solid #38bdf8; box-shadow: 0 4px 15px rgba(56, 189, 248, 0.25); object-fit: cover;">
+    </div>
+
 
     <!-- TOP BRANDING NAVIGATION BAR HEADER -->
     <header style="background:#1e293b; border-bottom:3px solid #38bdf8; padding:20px; position:sticky; top:0; z-index:100; box-shadow:0 4px 10px rgba(0,0,0,0.3);">
@@ -39,9 +44,10 @@
         
         <div style="background:#1e293b; border:1px solid #334155; border-radius:12px; padding:30px; box-shadow:0 10px 20px rgba(0,0,0,0.2);">
             <h3 style="font-size:22px; color:#38bdf8; margin-top:0; text-transform:uppercase; border-bottom:1px solid #334155; padding-bottom:10px;">🛡️ Executive Profile Summary</h3>
-            <p style="color:#cbd5e1; font-size:14.5px; line-height:1.8; text-align:justify; margin:15px 0 0 0;">
-                Born and raised in the Nkandla area and currently based in Johannesburg, I am a specialized cyber security developer operating across **Digital Forensics and Incident Response (DFIR), Application Security (AppSec), and Threat Intelligence Automation** [context]. I utilize an offensive adversary mindset to build robust, defensive web application perimeters, sanitize input parameters, and configure threat deception honeypots to trace threat actor footprints before they reach critical network assets.
-            </p>
+                <p>
+                 Born and raised in the Nkandla area and currently based in Johannesburg, I am a specialized cybersecurity developer operating across <strong>Digital Forensics and Incident Response (DFIR), Application Security (AppSec), and Threat Intelligence Automation</strong>. Combining 11 years of frontline security supervision with an adversary-informed defensive mindset, I build hardened web application perimeters, enforce parameterized input validation, and engineer active threat deception systems—including work published globally by <strong>Paraben Corporation (USA)</strong>—to trap and trace threat actors before they reach critical network assets.
+                </p>
+
         </div>
 
         <!-- BUGCROWD & VALIDATION METRICS PILL -->
@@ -80,7 +86,9 @@
                         <h4 style="margin:0; font-size:16px; color:#ffffff; font-weight:bold;">🛡️ StealthShield-Py Engine</h4>
                         <span style="background:#eab308; color:#0f172a; font-size:10px; font-weight:bold; padding:2px 8px; border-radius:4px; text-transform:uppercase;">Open Source</span>
                     </div>
-                    <p style="margin:0 0 15px 0; font-size:13px; color:#cbd5e1; text-align:justify;">An active-defense server extension built to completely blind automated web directory brute-force scanners like Gobuster. Catches administrative directory path guesses mid-air and enforces absolute status code response symmetry, cutting off informational exposure points entirely [context].</p>
+                        <p style="margin:0 0 15px 0; font-size:13px; color:#cbd5e1; text-align:justify;"> 
+                           An active-defense server extension built to blind automated web directory brute-force scanners like Gobuster. Catches administrative directory path guesses mid-air and enforces strict status-code response symmetry, cutting off informational and internal routing exposure points entirely.
+                        </p>
                     <div style="font-size:11px; font-weight:bold; color:#38bdf8; text-transform:uppercase; margin-bottom:20px;">Python / Flask Middleware / Scanner Cloaking</div>
                 </div>
                 <a href="https://github.com/fuzakhoza/StealthShield-Py.git" target="_blank" style="display:block; text-align:center; background:#38bdf8; color:#0f172a; padding:10px; font-weight:bold; border-radius:6px; text-decoration:none; font-size:13px; text-transform:uppercase; margin-top:auto;">View Repository Source →</a>
@@ -134,6 +142,19 @@
                     </div>
                     <p style="margin:0 0 15px 0; font-size:13px; color:#cbd5e1; text-align:justify;">An application security architecture display. Models backend database query validation pipelines, demonstrating how basic string concatenation allows complete authentication bypass leaks, and provides remedies via parameterized inputs.</p>
                     <div style="font-size:11px; font-weight:bold; color:#38bdf8; text-transform:uppercase; margin-bottom:20px;">SQLite3 Secure Coding / Input Sanitization / Parameterization</div>
+                </div>
+                <a href="https://github.com/fuzakhoza/Database-Security-Simulations..git" target="_blank" style="display:block; text-align:center; background:#111827; border:1px solid #334155; color:#94a3b8; padding:10px; font-weight:bold; border-radius:6px; text-decoration:none; font-size:13px; text-transform:uppercase; margin-top:auto;">Inspect Source Ledger →</a>
+            </div>
+
+            <!-- Gatekeeper v3 Card -->
+            <div style="background:#1e293b; border:1px solid #334155; border-radius:10px; padding:25px; display:flex; flex-direction:column; justify-content:space-between; box-shadow:0 4px 6px rgba(0,0,0,0.1); box-sizing:border-box;">
+                <div>
+                    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+                        <h4 style="margin:0; font-size:16px; color:#ffffff; font-weight:bold;">🔐 Gatekeeper v3 (TBAC Access Daemon)</h4>
+                        <span style="background:#a855f7; color:white; font-size:10px; font-weight:bold; padding:2px 8px; border-radius:4px; text-transform:uppercase;">Zero Trust / Linux IAM</span>
+                    </div>
+                    <p style="margin:0 0 15px 0; font-size:13px; color:#cbd5e1; text-align:justify;"> A zero-dependency Python security daemon enforcing CIA-aligned Time-Based Access Control (TBAC) on Linux servers. Broadcasts shift-end warnings, terminates non-admin sessions cleanly, locks accounts (usermod -L), seals remote ports via UFW outside business hours, and writes tamper-evident SIEM logs.</p>
+                    <div style="font-size:11px; font-weight:bold; color:#38bdf8; text-transform:uppercase; margin-bottom:20px;">Python 3 / Linux PAM & UFW / Cron Automation / SIEM Logging</div>
                 </div>
                 <a href="https://github.com/fuzakhoza/Database-Security-Simulations..git" target="_blank" style="display:block; text-align:center; background:#111827; border:1px solid #334155; color:#94a3b8; padding:10px; font-weight:bold; border-radius:6px; text-decoration:none; font-size:13px; text-transform:uppercase; margin-top:auto;">Inspect Source Ledger →</a>
             </div>
